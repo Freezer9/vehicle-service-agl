@@ -1,0 +1,11 @@
+[Unit]
+Description=Vehicle Data Service
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/vehicle-service
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
